@@ -21,9 +21,9 @@ jobs:
     name: Check Rust fmt
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Install latest nightly
-        uses: actions-rs/toolchain@v1
+        uses: actions-rs/toolchain@v1.0.7
         with:
             toolchain: nightly
             override: true
@@ -37,9 +37,9 @@ jobs:
     name: Check clippy
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Install latest nightly
-        uses: actions-rs/toolchain@v1
+        uses: actions-rs/toolchain@v1.0.7
         with:
             toolchain: nightly
             override: true
@@ -53,9 +53,9 @@ jobs:
     name: Building eth2fuzz cli tool
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Install latest nightly
-        uses: actions-rs/toolchain@v1
+        uses: actions-rs/toolchain@v1.0.7
         with:
             toolchain: nightly
             override: true
@@ -70,7 +70,7 @@ jobs:
     name: Building docker lighthouse
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Build Docker
         run: cd eth2fuzz && make lighthouse
       - name: Run target
@@ -81,7 +81,7 @@ jobs:
     name: Building docker lodestar
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Build Docker
         run: cd eth2fuzz && make lodestar
       - name: Run target
@@ -92,7 +92,7 @@ jobs:
     name: Building docker nimbus
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Build Docker
         run: cd eth2fuzz && make nimbus
       - name: Run target
@@ -103,7 +103,7 @@ jobs:
     name: Building docker prysm
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Build Docker
         run: cd eth2fuzz && make prysm
       - name: Run target
@@ -114,7 +114,7 @@ jobs:
     name: Building docker teku
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v2.8.0
       - name: Build Docker
         run: cd eth2fuzz && make teku
       - name: Run target
